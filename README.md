@@ -1,1 +1,1 @@
-# my-simple-app
+# my_simple_app
